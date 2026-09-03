@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Meryem 👋
 
-<!--
-**meryemnaddam18-stack/meryemnaddam18-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Programming Student  
+🐍 Python Developer  
+🟦 Currently Learning COBOL  
+🗄️ Interested in SQL & Databases  
+🐧 Learning Linux  
+🌐 Interested in Backend Development  
 
-Here are some ideas to get you started:
+## 🚀 Technologies I'm Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- COBOL
+- SQL
+- PostgreSQL
+- Git & GitHub
+- Linux
+- REST APIs
+- Docker
+- Backend Development
+
+## 🎯 Current Goal
+
+I'm currently building projects and improving my skills to prepare for a software development co-op opportunity.
+
+## 📂 Projects
+
+🚧 New projects coming soon!
+
+## 📫 Connect With Me
+
+- GitHub: [meryemnaddam18-stack](https://github.com/meryemnaddam18-stack)
+
+---
+
+⭐ Follow my journey as I build projects and grow as a developer!
