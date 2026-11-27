@@ -69,10 +69,20 @@ I'm a Computer Programming (Co-op) student at **Algonquin College** with a backg
 
 ## Featured Projects
 
+### [Network Troubleshooting Labs](https://github.com/meryemnaddam18-stack/network-troubleshooting-labs)
+15 network incidents diagnosed and documented as support tickets, from physical-layer faults to DHCP, DNS, routing, ACLs, port security and duplex mismatches. Tickets 11–15 are **blind, interview-style cases**: I diagnosed unknown faults from command output alone, and the write-ups keep the wrong turns. Each ticket follows a bottom-up OSI method: scope, compare to baseline, prove the root cause, fix, verify.
+
+`Cisco IOS` `Packet Tracer` `Troubleshooting` `DHCP` `DNS` `ACLs` `VLANs`
+
 ### [Network Monitoring & Incident Management System](https://github.com/meryemnaddam18-stack/network-monitoring-system)
 A Java service that pings network devices every 5 seconds, records latency, packet loss and jitter in PostgreSQL, and automatically opens and resolves incidents when devices go down or come back up. Includes reporting and unit tests.
 
 `Java` `PostgreSQL` `JDBC` `Maven` `JUnit 5`
+
+### [Secure Remote Access Lab](https://github.com/meryemnaddam18-stack/secure-remote-access-lab)
+A site-to-site IPsec VPN between two offices with SSH-hardened network devices, built in Cisco Packet Tracer. Part 2 (in progress) extends it to cloud remote access on Azure with WireGuard.
+
+`IPsec VPN` `SSH` `Cisco Packet Tracer` `Azure` `WireGuard`
 
 ### [Homelab Network](https://github.com/meryemnaddam18-stack/homelab-network)
 A documented lab network with topology diagrams, device configurations and verification output, built and tested in Cisco Packet Tracer.
